@@ -18,7 +18,7 @@ Kulit sensitif yang dehidrasi akan terasa kencang tertarik dan mudah mengalami f
 
 Penggunaan Hyaluronic Acid secara rutin dari rangkaian perawatan mejaviskincare.co.id membantu menjaga kenyal dan kenyamanan tekstur kulit sepanjang hari tanpa risiko menyumbat pori-pori.
 
-[text](url)
+(url)
 Kenyamanan dan keamanan kulit sensitif adalah prioritas utama di Mejaviskin. Karena itu, formula kami diformulasikan tanpa bahan-bahan pemicu iritasi umum seperti:
 
 Pewangi Sintetis: Bebas dari wewangian buatan yang berisiko memicu alergi kontak.
