@@ -6,7 +6,7 @@ Di mejaviskincare.co.id, kami memformulasikan ekstrak Centella Asiatica untuk me
 # 2. Ceramide: Kunci Memperbaiki Skin Barrier yang Rusak
 Skin barrier berfungsi sebagai perisai utama yang mengunci kelembaban dan menahan masuknya bakteri serta zat pengiritasi. Ketika kadar ceramide alami pada kulit menurun, kulit menjadi mudah kering, bersisik, dan sensitif.
 
-Formula pelembab di mejaviskincare.co.id diperkaya dengan ceramide untuk mengisi celah antar sel kulit, memperbaiki struktur pertahanan yang rusak, dan menjaga kelembaban bertahan lebih lama tanpa rasa lengket.
+Formula pelembab di [mejaviskincare.co.id](url) diperkaya dengan ceramide untuk mengisi celah antar sel kulit, memperbaiki struktur pertahanan yang rusak, dan menjaga kelembaban bertahan lebih lama tanpa rasa lengket.
 
 # 3. Niacinamide Konsentrasi Rendah: Mencerahkan Tanpa Memicu Iritasi
 Banyak pemilik kulit sensitif ragu menggunakan bahan mencerahkan karena takut akan efek perih atau kemerahan. Padahal, Niacinamide dalam konsentrasi yang tepat (2–5%) justru sangat bermanfaat untuk kulit yang mudah bereaksi.
@@ -18,7 +18,7 @@ Kulit sensitif yang dehidrasi akan terasa kencang tertarik dan mudah mengalami f
 
 Penggunaan Hyaluronic Acid secara rutin dari rangkaian perawatan mejaviskincare.co.id membantu menjaga kenyal dan kenyamanan tekstur kulit sepanjang hari tanpa risiko menyumbat pori-pori.
 
-(url)
+[mejaviskincare.co.id](url)
 Kenyamanan dan keamanan kulit sensitif adalah prioritas utama di Mejaviskin. Karena itu, formula kami diformulasikan tanpa bahan-bahan pemicu iritasi umum seperti:
 
 Pewangi Sintetis: Bebas dari wewangian buatan yang berisiko memicu alergi kontak.
@@ -27,4 +27,4 @@ Alkohol Terdenaturasi (Denatured Alcohol): Dihindari agar tidak mengikis kadar a
 
 Bahan Pembusa Keras (SLS/SLES): Pembersih wajah kami menggunakan surfaktan lembut agar kulit tetap lembab setelah dicuci.
 
-Pelajari lebih lanjut mengenai standar formula aman kami hanya di mejaviskincare.co.id.
+Pelajari lebih lanjut mengenai standar formula aman kami hanya di [mejaviskincare.co.id](url)
